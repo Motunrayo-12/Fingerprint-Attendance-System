@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Session - FAS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="attendance-session.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="brand-area">
+            <i class="fa-solid fa-fingerprint icon-lg" style="font-size: 28px; color: #1a73e8;"></i>
+            <div class="brand-text">
+                <h2>FAS</h2>
+                <p>Fingerprint Attendance System</p>
+            </div>
+        </div>
+       
+        <nav class="nav-links">
+            <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="attendance-session.html" class="nav-item active"><i class="fa-regular fa-calendar-days"></i> Attendance Sessions</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-user-group"></i> Students</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-clipboard-check"></i> Attendance</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-chart-line"></i> Reports</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+            <a href="#" class="nav-item logout"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="page-title" style="margin-bottom: 25px;">
+            <h1>Create Attendance Session</h1>
+            <p style="color: #64748b;">Fill in the session details and set the time window for attendance.</p>
+        </header>
+
+        <section class="card">
+            <div class="card-title"><i class="fa-regular fa-clipboard"></i> Session Information</div>
+            <div class="form-grid">
+                <div class="field">
+                    <label>Course Code</label>
+                    <select><option>CSC101 - Introduction to Computer Science</option></select>
+                </div>
+                <div class="field">
+                    <label>Course Title</label>
+                    <input type="text" value="Introduction to Computer Science" readonly>
+                </div>
+                <div class="field">
+                    <label>Date</label>
+                    <input type="date" value="2024-05-24">
+                </div>
+                <div class="field">
+                    <label>Venue / Room (Optional)</label>
+                    <input type="text" placeholder="LT-1">
+                </div>
+            </div>
+            <div class="field" style="margin-top: 20px;">
+                <label>Description (Optional)</label>
+                <textarea rows="3" placeholder="Week 6 Lecture"></textarea>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="card-title"><i class="fa-regular fa-clock"></i> Attendance Time Window</div>
+            <div class="form-grid">
+                <div class="field">
+                    <label>Start Time (Open)</label>
+                    <input type="time" value="08:00">
+                </div>
+                <div class="field">
+                    <label>End Time (Close)</label>
+                    <input type="time" value="08:30">
+                </div>
+                <div class="info-note">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <div><strong>Important</strong><br>Students can only mark attendance within the time window.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="preview-box">
+            <div class="card-title"><i class="fa-regular fa-eye"></i> Session Preview</div>
+            <div class="preview-content">
+                <span><i class="fa-regular fa-calendar"></i> Date: 24/05/2024</span>
+                <span><i class="fa-solid fa-book"></i> Course: CSC101</span>
+                <span><i class="fa-regular fa-clock"></i> Window: 08:00 AM - 08:30 AM</span>
+                <span><i class="fa-solid fa-hourglass-half"></i> Duration: 30 minutes</span>
+            </div>
+        </section>
+
+        <div class="actions">
+            <button class="btn-cancel">Cancel</button>
+            <button class="btn-primary"><i class="fa-solid fa-plus"></i> Create Session</button>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div class="dashboard-wrapper">
+    <aside class="sidebar">
+        <div class="brand">
+            <i class="fa-solid fa-fingerprint icon-lg"></i>
+            <div class="brand-text">
+                <h1>FAS</h1>
+                <p>Fingerprint Attendance System</p>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="dashboard.html" class="nav-item active"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="attendance-session.html" class="nav-item"><i class="fa-regular fa-calendar-days"></i> Attendance Sessions</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-user-group"></i> Students</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-clipboard-check"></i> Attendance</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-chart-line"></i> Reports</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+            <a href="#" class="nav-item logout"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="top-bar">
+            <div class="breadcrumb"><i class="fa-solid fa-bars"></i> <span>Dashboard</span></div>
+            <div class="user-info">Welcome, Lecturer <i class="fa-solid fa-circle-user"></i></div>
+        </header>
+
+        <section class="kpi-container">
+            <div class="kpi-card"><i class="fa-solid fa-graduation-cap blue-bg"></i><div><h2>12</h2><p>Total Courses</p></div></div>
+            <div class="kpi-card"><i class="fa-solid fa-user-group green-bg"></i><div><h3>340</h3><p>Total Students</p></div></div>
+            <div class="kpi-card"><i class="fa-regular fa-calendar purple-bg"></i><div><h3>5</h3><p>Sessions Today</p></div></div>
+            <div class="kpi-card"><i class="fa-solid fa-check-double orange-bg"></i><div><h3>92%</h3><p>Average Attendance</p></div></div>
+        </section>
+
+        <section class="main-card">
+            <div class="card-header"><h3>Recent Sessions</h3>
+             <a href="new-session.html" style="text-decoration: none;">
+                  <button class="btn-primary">
+                      <i class="fa-solid fa-plus"></i>
+                      New Session
+                      </button>
+             </a> 
+            </div>
+            <table>
+                <thead>
+                    <tr><th>No.</th><th>Course Code</th><th>Course Title</th><th>Date</th><th>Time</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>CSC101</td><td>Introduction to Computer Science</td><td>24/05/2024</td><td>08:00 AM</td><td><span class="badge closed">Closed</span></td><td><i class="fa-regular fa-eye"></i></td></tr>
+                    <tr><td>2</td><td>CSC203</td><td>Data Structures</td><td>24/05/2024</td><td>01:00 PM</td><td><span class="badge progress">In Progress</span></td><td><i class="fa-regular fa-eye"></i></td></tr>
+                    <tr><td>3</td><td>PHY112</td><td>General Physics 11</td><td>24/05/2024</td><td>02:00 PM</td><td><span class="badge progress">Upcoming</span></td><td><i class="fa-regular fa-eye"></i></td></tr>
+                    <tr><td>4</td><td>CSC305</td><td>Database Systems</td><td>24/05/2024</td><td>03:00 PM</td><td><span class="badge upcoming">Upcoming</span></td><td><i class="fa-regular fa-eye"></i></td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="Quick-container">
+            <div class="Quick-card"><i class="fa-solid fa-user-group blue-bg"></i><div><h2>340</h2><p>Total Students</p></div></div>
+            <div class="Quick-card"><i class="fa-solid fa-user-group green-bg"></i><div><h3>314</h3><p>Present Today</p></div></div>
+            <div class="Quick-card"><i class="fa-solid fa-user-group red-bg"></i><div><h3>26</h3><p>Absent Today</p></div></div>
+            <div class="Quick-card"><i class="fa-solid fa-check-double orange-bg"></i><div><h3>92%</h3><p>Average Attendance</p></div></div>
+        </section>
+    </main>
+</div>
+</body>
+</html>
